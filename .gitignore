@@ -36,7 +36,28 @@ migrate_working_dir/
 /build/
 /coverage/
 /debug.log
-/ctf_yacelga_damaris/
+# CTF submission: allow only the explicitly selected deliverables.
+/ctf_yacelga_damaris/*
+!/ctf_yacelga_damaris/respuestas.md
+!/ctf_yacelga_damaris/SELLO.txt
+!/ctf_yacelga_damaris/estaciones/
+/ctf_yacelga_damaris/estaciones/*
+!/ctf_yacelga_damaris/estaciones/6/
+/ctf_yacelga_damaris/estaciones/6/*
+!/ctf_yacelga_damaris/estaciones/6/proyecto/
+/ctf_yacelga_damaris/estaciones/6/proyecto/*
+!/ctf_yacelga_damaris/estaciones/6/proyecto/hooks/
+/ctf_yacelga_damaris/estaciones/6/proyecto/hooks/*
+!/ctf_yacelga_damaris/estaciones/6/proyecto/hooks/pretooluse.py
+!/ctf_yacelga_damaris/estaciones/7/
+/ctf_yacelga_damaris/estaciones/7/*
+!/ctf_yacelga_damaris/estaciones/7/politica.json
+
+# Local credentials, CTF state and editor settings stay out of Git.
+/ctf_yacelga_damaris/ctf.json
+/ctf_yacelga_damaris/.ctf_estado.json
+/ctf_yacelga_damaris/estaciones/6/proyecto/.env
+/.vscode/settings.json
 
 # Symbolication related
 app.*.symbols
